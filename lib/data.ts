@@ -268,51 +268,6 @@ export const experience: Experience[] = [
 
 // ---------- Projects ----------
 
-export const inverterShots = [
-  shot(
-    "inverter/dashboard",
-    620,
-    1378,
-    "Dashboard",
-    "3POL dashboard with a generated-power card and chart, a status chip, and tiles for PV voltage, output voltage, output current and energy consumed. Demo data."
-  ),
-  shot(
-    "inverter/devices",
-    620,
-    1378,
-    "Devices",
-    "3POL Inverter Devices screen listing inverters with their MAC address and owner details. Demo data."
-  ),
-  shot(
-    "inverter/users",
-    620,
-    1378,
-    "Users",
-    "3POL All Users screen with avatars, role badges and a delete button per user. Demo data."
-  ),
-  shot(
-    "inverter/details",
-    620,
-    1378,
-    "Device details",
-    "3POL dashboard scrolled to the metric tiles and the device details card with MAC address, version and last-updated time. Demo data."
-  ),
-  shot(
-    "inverter/add-device",
-    620,
-    1378,
-    "Add device",
-    "3POL Add Device screen with MAC address and inverter name fields."
-  ),
-  shot(
-    "inverter/login",
-    620,
-    1378,
-    "Log in",
-    "3POL log-in screen with username and password fields, social and fingerprint options and a create-account button."
-  ),
-];
-
 export type Project = {
   name: string;
   period?: string;
@@ -367,23 +322,6 @@ export const projects: Project[] = [
     },
     links: [{ label: "Get it on Google Play", href: "https://play.google.com/store/apps/details?id=io.netapi.demarc" }],
     accent: "#4C8DFF",
-  },
-  {
-    name: "3POL Solar Inverter App",
-    kind: "Flutter app, internship project",
-    summary:
-      "A mobile app for monitoring solar inverters: live readings, device management and user administration over a REST API.",
-    bullets: [
-      "Sign up and token-based sign in.",
-      "Dashboard with generated power, PV and output voltage, current and a chart of recent readings.",
-      "Register inverters by MAC address and see each device with its owner.",
-      "User list with removal, for admins.",
-    ],
-    tags: ["Flutter", "Dart", "MVVM", "Provider", "Dio", "REST APIs"],
-    visual: "phones",
-    shots: inverterShots,
-    note: "Screenshots show demo data from a local test server.",
-    accent: "#FFB86B",
   },
   {
     name: "NetAPI Website",
